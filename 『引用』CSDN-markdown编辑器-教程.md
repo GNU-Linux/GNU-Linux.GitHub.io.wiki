@@ -150,6 +150,7 @@ cond(no)->op
     1. IE9不支持文件导入导出
     1. IE10不支持拖拽文件导入
 
+[来源：欢迎使用CSDN-markdown编辑器](http://write.blog.csdn.net/mdeditor)
 ---------
 
 [1]: http://math.stackexchange.com/
@@ -158,6 +159,3 @@ cond(no)->op
 [4]: http://bramp.github.io/js-sequence-diagrams/
 [5]: http://adrai.github.io/flowchart.js/
 [6]: https://github.com/benweet/stackedit
-
-[来源：欢迎使用CSDN-markdown编辑器](http://write.blog.csdn.net/mdeditor)
----------
